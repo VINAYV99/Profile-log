@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO</title>
+</head>
+<body style="display:flex; flex-direction: column; justify-content: center; align-items: center; ">
+
+    <!-- <div><h1 style="color: rgb(88, 181, 204); text-align: center;">To Do List</h1></div>
+    
+<div style="background-color: rgb(161, 188, 211); width: 50%; display: flex; justify-content: center; align-items: center; border-radius: 5px;">
+<form  id="myform" style="display: flex; width: 100%; gap:10px;  justify-content: center; align-items: center;">
+    <textarea name="text" id="textarea" placeholder="Enter the task" ;style="flex:1; padding:5px; border-radius:5px; font-size:large;""></textarea>
+    <button id="add" type="submit" style="margin: 5px; border-radius: 10px; border:none; height: 25px; background-color:rgb(190, 229, 132); cursor: pointer;">Add</button>
+
+</form>
+
+</div>
+
+<div id="addedarea" style="display: flex; flex-direction:column; background-color: tomato; margin: 5px; border: 5px; width: 50%; justify-content: center; align-items:center" >
+<div id="list"></div>
+
+
+
+</div> -->
+
+
+<div>
+
+    <h1>Employee table</h1>
+<fieldset>
+<legend><h2>Form</h2></legend>
+<form id="myform">
+    <input id="name" name="name" type="text" placeholder="Name" ><br><br>
+   
+    <input id="role" name="role" type="text" placeholder="Role"> <br><br>
+
+     <input id="exp" name="exp" type="text" placeholder="Experience"> <br> <br>
+
+    <input id="sal" name="sal" type="text" placeholder="Salary"><br><br>
+
+    <input id="email" name="email" type="email" placeholder="Mail"><br><br>
+
+
+    <button id="submit" type="submit" style="background-color: green;">Submit</button>
+    
+
+    <button id="reset" type="reset" onclick="reset()" style="background-color: tomato;" >Reset</button>
+
+</form>
+
+<p id="error" style="color: red;"></p>
+
+</fieldset>
+
+<fieldset>
+
+    <legend><h2>Stored in Local Storage</h2></legend>
+
+    <table border="2">
+    <thead>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Role</th>
+        <th>Experience</th>
+        <th >Salary</th>
+        <th>Email</th>
+        <th id="actions">Actions</th>
+    </thead>
+
+
+    <tbody id="list" >
+
+    </tbody>
+
+    </table>
+
+</fieldset>
+
+
+    <button id="show"></button>
+
+
+</div>
+
+
+
+
+
+<script src="todo.js"></script>
+</body>
+</html>
